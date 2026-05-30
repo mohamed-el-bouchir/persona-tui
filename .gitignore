@@ -1,0 +1,7 @@
+persona-tui
+persona-tui.exe
+vault.enc
+.vault_meta
+dist/
+*.out
+*.test
